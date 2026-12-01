@@ -1,3 +1,26 @@
+
+Gabriel-Gibson-AI-Portfolio/
+│
+├── README.md
+│
+├── AI-Projects/
+│   │
+│   └── SafeNest-AI/
+│       ├── README.md
+│       ├── presentation/
+│       │   └── SafeNest-AI.pdf
+│       ├── documentation/
+│       ├── notebooks/
+│       └── results/
+│
+├── ComputerVision-ITAI1378/
+│   ├── README.md
+│   ├── notebooks/
+│   └── results/
+│
+└── Other-AI-Projects/
+      └── README.md
+  
 # Gabriel Gibson | AI Portfolio
 
 Welcome to my Artificial Intelligence Portfolio!
