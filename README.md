@@ -63,6 +63,7 @@ More artificial intelligence and machine learning projects will be added as I co
 ## Contact
 - Name: Gabriel Gibson
 - Email: Amazingunderdog@gmail.com
+- LinkedIn: Underdog Series
 
 ---
 Thank you for visiting my AI Portfolio!
